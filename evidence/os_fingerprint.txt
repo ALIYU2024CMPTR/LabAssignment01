@@ -1,0 +1,1 @@
+# Nmap 7.95 scan initiated Tue Oct 14 03:46:43 2025 as: /usr/lib/nmap/nmap --privileged -O -oN /home/A.FARI/LabAssignment/evidence/os_fingerprint.txt scanme.nmap.org

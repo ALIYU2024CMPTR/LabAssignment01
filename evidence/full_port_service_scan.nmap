@@ -1,0 +1,1 @@
+# Nmap 7.95 scan initiated Tue Oct 14 03:48:11 2025 as: /usr/lib/nmap/nmap --privileged -p- -oN /home/A.FARI/LabAssignment/evidence/full_port_service_scan.nmap scanme.nmap.org
